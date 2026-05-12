@@ -1,0 +1,30 @@
+{
+  "name": "gestiondemultisesionesenaplicacionesweb",
+  "version": "1.0.0",
+  "description": "Una guía práctica para desarrolladores web y arquitectos de software sobre el control de sesiones, seguridad y estrategias de implementación con Node.js, PHP y Java.",
+  "main": "index.js",
+  "type":"module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DiegoTecorralco/GestiondeMultisesionesenAplicacionesWeb.git"
+  },
+  "keywords": [],
+  "author": "Diego Tecorralco (TecoDev)",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/DiegoTecorralco/GestiondeMultisesionesenAplicacionesWeb/issues"
+  },
+  "homepage": "https://github.com/DiegoTecorralco/GestiondeMultisesionesenAplicacionesWeb#readme",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
